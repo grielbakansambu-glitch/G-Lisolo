@@ -1,0 +1,42 @@
+# ==========================================
+# IDE / Éditeurs
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Backend (PHP)
+# ==========================================
+backend/vendor/
+backend/.env
+backend/storage/*.lock
+backend/storage/logs/
+*.log
+
+# ==========================================
+# Mobile (Flutter / Dart)
+# ==========================================
+mobile/.dart_tool/
+mobile/.packages
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.pub-cache/
+
+# Android
+mobile/android/.gradle/
+mobile/android/local.properties
+
+# iOS
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+
+# ==========================================
+# Système
+# ==========================================
+.DS_Store
+Thumbs.db
