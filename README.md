@@ -120,5 +120,5 @@ Le projet évoluera progressivement au fil des apprentissages et des travaux ré
 ---
 
 <p align="center">
-Développé dans le cadre du projet <strong>G-Lisolo</strong>.
+ <strong>G-Lisolo</strong> est développé dans le cadre d'apprentissage.
 </p>
