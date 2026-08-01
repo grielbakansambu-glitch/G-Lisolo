@@ -39,7 +39,7 @@ Le projet est développé selon une démarche d'ingénierie logicielle complète
 
 ---
 
-## 🛠️ Stack technique
+##  Stack technique
 
 | Composant               | Technologie     |
 | ----------------------- | --------------- |
